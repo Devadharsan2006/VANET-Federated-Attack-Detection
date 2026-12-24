@@ -1,0 +1,85 @@
+{
+  "interpretation_caveat": "Original and group-aware test sets differ. Their metric differences are descriptive, not paired estimates.",
+  "original_test_duplicate_audit": {
+    "distinct_record_contents_in_both_splits": 1135,
+    "training_rows_in_shared_content_groups": 3872,
+    "test_rows_matching_training_content": 1722,
+    "test_percent_matching_training_content": 4.304892377690558,
+    "one_to_one_duplicate_overlap_pairs": 1679,
+    "one_to_one_overlap_percent_of_test": 4.197395065123372
+  },
+  "group_aware_test_duplicate_audit": {
+    "distinct_record_contents_in_both_splits": 0,
+    "training_rows_in_shared_content_groups": 0,
+    "test_rows_matching_training_content": 0,
+    "test_percent_matching_training_content": 0.0,
+    "one_to_one_duplicate_overlap_pairs": 0,
+    "one_to_one_overlap_percent_of_test": 0.0
+  },
+  "group_split": {
+    "split_strategy": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "random_seed": 42,
+    "unique_content_groups": 193183,
+    "train_content_groups": 154877,
+    "test_content_groups": 38306,
+    "group_overlap": 0,
+    "train_samples": 160664,
+    "test_samples": 39338,
+    "actual_test_fraction": 0.19668803311966881,
+    "train_label_counts": {
+      "0": 95459,
+      "1": 65205
+    },
+    "test_label_counts": {
+      "0": 23518,
+      "1": 15820
+    },
+    "scaler_fitted_on": "group_aware_training_data_only",
+    "duplicate_rows_removed": 0
+  },
+  "centralized_minus_iid_accuracy": 0.014599635009124756,
+  "iid_minus_noniid_accuracy": -0.0014749631259217688,
+  "iid_minus_noniid_attack_recall": 0.008515890157358819,
+  "original_vs_group_aware": {
+    "Centralized MLP": {
+      "accuracy_delta": 0.00194292895486603,
+      "attack_recall_delta": -0.003204653867892815,
+      "f1_delta": -0.0010993616956138652,
+      "original_test_samples": 40001,
+      "group_aware_test_samples": 39338
+    },
+    "Federated MLP (IID)": {
+      "accuracy_delta": -0.005014200487684417,
+      "attack_recall_delta": -0.007931426168586664,
+      "f1_delta": -0.011028495784762504,
+      "original_test_samples": 40001,
+      "group_aware_test_samples": 39338
+    },
+    "Federated MLP (Non-IID)": {
+      "accuracy_delta": -0.0028540016836656745,
+      "attack_recall_delta": -0.009529316036512303,
+      "f1_delta": -0.009828486351243448,
+      "original_test_samples": 40001,
+      "group_aware_test_samples": 39338
+    }
+  },
+  "notes": [
+    "Attack is the positive class.",
+    "The original random row split has exact duplicate feature-label contents across train and test.",
+    "The group-aware split kept all exact feature-label groups on one side and retained all records.",
+    "No Random Forest or XGBoost model artifact was available; neither was retrained.",
+    "False negatives are missed attacks and have direct VANET security implications."
+  ],
+  "graphs": [
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_accuracy_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_precision_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_recall_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_f1_score_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_fpr_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_fnr_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\confusion_matrices.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\iid_noniid_convergence.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701_validated\\graphs\\original_vs_group_aware_metrics.png"
+  ]
+}

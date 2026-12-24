@@ -1,0 +1,14 @@
+{
+  "iid_result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\iid\\phase6_real_20261224_135430_957",
+  "noniid_result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\noniid\\phase6_real_20261224_135430_957",
+  "graphs": [
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\iid_accuracy_vs_rounds.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\noniid_accuracy_vs_rounds.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\iid_noniid_accuracy_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\iid_noniid_loss_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\client_sample_distribution.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\client_attack_normal_distribution.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\training_time_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\comparison\\phase6_real_20261224_135430_957\\communication_overhead_comparison.png"
+  ]
+}

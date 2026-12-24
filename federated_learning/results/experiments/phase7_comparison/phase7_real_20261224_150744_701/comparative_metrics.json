@@ -1,0 +1,202 @@
+{
+  "positive_class": "Attack",
+  "original_split_approaches": [
+    {
+      "approach": "Original Random Forest",
+      "status": "not_evaluated",
+      "evaluation_split": "not available",
+      "test_samples": null,
+      "reason": "No saved original model artifact was present; retraining was not performed because approval was not granted."
+    },
+    {
+      "approach": "Original XGBoost",
+      "status": "not_evaluated",
+      "evaluation_split": "not available",
+      "test_samples": null,
+      "reason": "No saved original model artifact was present; retraining was not performed because approval was not granted."
+    },
+    {
+      "approach": "Centralized MLP",
+      "status": "evaluated",
+      "evaluation_split": "Original Phase 3 stratified split",
+      "test_samples": 40001,
+      "accuracy": 0.7834554136146596,
+      "precision": 0.9449097558098384,
+      "recall": 0.4942918852206109,
+      "f1_score": 0.6490559922210518,
+      "fpr": 0.019625147083543452,
+      "fnr": 0.505708114779389,
+      "loss": 0.4724296033382416,
+      "tn": 23329,
+      "fp": 467,
+      "fn": 8195,
+      "tp": 8010,
+      "confusion_matrix": [
+        [
+          23329,
+          467
+        ],
+        [
+          8195,
+          8010
+        ]
+      ],
+      "result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\centralized_mlp\\phase7_real_20261224_150744_701",
+      "classification_report": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\centralized_mlp\\phase7_real_20261224_150744_701\\classification_report.json",
+      "round_history": null
+    },
+    {
+      "approach": "Federated MLP (IID)",
+      "status": "evaluated",
+      "evaluation_split": "Original Phase 3 stratified split",
+      "test_samples": 40001,
+      "accuracy": 0.7688557786055349,
+      "precision": 0.9451196111040041,
+      "recall": 0.45590867016352976,
+      "f1_score": 0.6151028224127884,
+      "fpr": 0.018028240040342914,
+      "fnr": 0.5440913298364702,
+      "loss": 0.48926427960395813,
+      "tn": 23367,
+      "fp": 429,
+      "fn": 8817,
+      "tp": 7388,
+      "confusion_matrix": [
+        [
+          23367,
+          429
+        ],
+        [
+          8817,
+          7388
+        ]
+      ],
+      "result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\iid\\phase6_real_20261224_135430_957",
+      "classification_report": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\iid\\phase6_real_20261224_135430_957\\classification_report.json",
+      "round_history": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\iid\\phase6_real_20261224_135430_957\\round_history.json"
+    },
+    {
+      "approach": "Federated MLP (Non-IID)",
+      "status": "evaluated",
+      "evaluation_split": "Original Phase 3 stratified split",
+      "test_samples": 40001,
+      "accuracy": 0.7703307417314567,
+      "precision": 0.9689922480620154,
+      "recall": 0.44739278000617094,
+      "f1_score": 0.6121501245408874,
+      "fpr": 0.009749537737434862,
+      "fnr": 0.5526072199938291,
+      "loss": 0.49107757210731506,
+      "tn": 23564,
+      "fp": 232,
+      "fn": 8955,
+      "tp": 7250,
+      "confusion_matrix": [
+        [
+          23564,
+          232
+        ],
+        [
+          8955,
+          7250
+        ]
+      ],
+      "result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\noniid\\phase6_real_20261224_135430_957",
+      "classification_report": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\noniid\\phase6_real_20261224_135430_957\\classification_report.json",
+      "round_history": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\noniid\\phase6_real_20261224_135430_957\\round_history.json"
+    }
+  ],
+  "group_aware_approaches": [
+    {
+      "approach": "Group-aware Centralized MLP",
+      "status": "evaluated",
+      "evaluation_split": "StratifiedGroupKFold, 5 folds",
+      "test_samples": 39338,
+      "accuracy": 0.7853983425695257,
+      "precision": 0.9520833333333333,
+      "recall": 0.4910872313527181,
+      "f1_score": 0.647956630525438,
+      "fpr": 0.01662556339824815,
+      "fnr": 0.508912768647282,
+      "loss": 0.47423720359802246,
+      "tn": 23127,
+      "fp": 391,
+      "fn": 8051,
+      "tp": 7769,
+      "confusion_matrix": [
+        [
+          23127,
+          391
+        ],
+        [
+          8051,
+          7769
+        ]
+      ],
+      "result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\centralized_mlp",
+      "classification_report": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\centralized_mlp\\classification_report.json",
+      "round_history": null
+    },
+    {
+      "approach": "Group-aware Federated MLP (IID)",
+      "status": "evaluated",
+      "evaluation_split": "StratifiedGroupKFold, 5 folds",
+      "test_samples": 39338,
+      "accuracy": 0.7638415781178505,
+      "precision": 0.9271323914181057,
+      "recall": 0.4479772439949431,
+      "f1_score": 0.6040743266280258,
+      "fpr": 0.023683986733565778,
+      "fnr": 0.5520227560050569,
+      "loss": 0.4947110414505005,
+      "tn": 22961,
+      "fp": 557,
+      "fn": 8733,
+      "tp": 7087,
+      "confusion_matrix": [
+        [
+          22961,
+          557
+        ],
+        [
+          8733,
+          7087
+        ]
+      ],
+      "result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\experiments\\iid\\phase7_groupaware_20261224_150744_701",
+      "classification_report": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\experiments\\iid\\phase7_groupaware_20261224_150744_701\\classification_report.json",
+      "round_history": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\experiments\\iid\\phase7_groupaware_20261224_150744_701\\round_history.json"
+    },
+    {
+      "approach": "Group-aware Federated MLP (Non-IID)",
+      "status": "evaluated",
+      "evaluation_split": "StratifiedGroupKFold, 5 folds",
+      "test_samples": 39338,
+      "accuracy": 0.767476740047791,
+      "precision": 0.964628881771341,
+      "recall": 0.43786346396965864,
+      "f1_score": 0.6023216381896439,
+      "fpr": 0.010800238115486012,
+      "fnr": 0.5621365360303413,
+      "loss": 0.49642932415008545,
+      "tn": 23264,
+      "fp": 254,
+      "fn": 8893,
+      "tp": 6927,
+      "confusion_matrix": [
+        [
+          23264,
+          254
+        ],
+        [
+          8893,
+          6927
+        ]
+      ],
+      "result_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\experiments\\noniid\\phase7_groupaware_20261224_150744_701",
+      "classification_report": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\experiments\\noniid\\phase7_groupaware_20261224_150744_701\\classification_report.json",
+      "round_history": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\experiments\\noniid\\phase7_groupaware_20261224_150744_701\\round_history.json"
+    }
+  ],
+  "random_forest_xgboost_status": "not evaluated; saved artifacts absent"
+}
