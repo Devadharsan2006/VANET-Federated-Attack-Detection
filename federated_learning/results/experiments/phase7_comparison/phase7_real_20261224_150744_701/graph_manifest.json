@@ -1,0 +1,29 @@
+{
+  "graphs": [
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_accuracy_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_precision_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_recall_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_f1_score_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_fpr_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_fnr_comparison.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\confusion_matrices.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\iid_noniid_convergence.png",
+    "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\experiments\\phase7_comparison\\phase7_real_20261224_150744_701\\graphs\\original_vs_group_aware_metrics.png"
+  ],
+  "metrics_plotted": [
+    "accuracy",
+    "precision",
+    "recall",
+    "f1_score",
+    "fpr",
+    "fnr"
+  ],
+  "confusion_matrices": [
+    "Centralized MLP",
+    "Federated MLP (IID)",
+    "Federated MLP (Non-IID)",
+    "Group-aware Centralized MLP",
+    "Group-aware Federated MLP (IID)",
+    "Group-aware Federated MLP (Non-IID)"
+  ]
+}

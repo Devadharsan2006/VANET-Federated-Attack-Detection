@@ -1,0 +1,133 @@
+{
+  "experiment": "iid",
+  "run_id": "phase7_groupaware_20261224_150744_701",
+  "num_clients": 4,
+  "num_rounds": 5,
+  "fit_fraction": 1.0,
+  "local_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "random_seed": 42,
+  "model": {
+    "input_dim": 11,
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "dropout": 0.1,
+    "output_dim": 1
+  },
+  "test_samples": 39338,
+  "flower_version": "1.13.1",
+  "aggregation": "FedAvg",
+  "model_parameter_count": 2881,
+  "model_payload_bytes_per_client": 11524,
+  "dataset_summary": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "record_count": 200002,
+    "feature_columns": [
+      "speed_magnitude",
+      "heading_magnitude",
+      "acceleration_magnitude",
+      "posx",
+      "posy",
+      "hedx",
+      "hedy",
+      "spdy",
+      "spdx",
+      "aclx",
+      "acly"
+    ],
+    "target_column": "binary_label",
+    "label_mapping": {
+      "Normal": 0,
+      "Attack": 1,
+      "Fault": 1
+    },
+    "class_counts": {
+      "0": 118977,
+      "1": 81025
+    },
+    "class_proportions": {
+      "0": 0.5948790512094879,
+      "1": 0.4051209487905121
+    },
+    "duplicate_full_rows": 6819,
+    "duplicate_rows_retained": true,
+    "split_type": "group_aware"
+  },
+  "duplicate_data_audit": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "source_duplicate_rows": 6819,
+    "train_test": {
+      "distinct_record_contents_in_both_splits": 0,
+      "training_rows_in_shared_content_groups": 0,
+      "test_rows_matching_training_content": 0,
+      "test_percent_matching_training_content": 0.0,
+      "one_to_one_duplicate_overlap_pairs": 0,
+      "one_to_one_overlap_percent_of_test": 0.0
+    },
+    "client_partitions": {
+      "iid": {
+        "duplicate_content_groups_across_clients": 1873,
+        "row_assignments_in_cross_client_duplicate_groups": 7161,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 4.457127919135587
+      },
+      "noniid": {
+        "duplicate_content_groups_across_clients": 1433,
+        "row_assignments_in_cross_client_duplicate_groups": 6195,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 3.8558731265249215
+      }
+    }
+  },
+  "partitioning": {
+    "dirichlet_alpha": 0.3,
+    "distribution_client_statistics": {
+      "0": {
+        "sample_count": 40167,
+        "label_counts": {
+          "0": 23865,
+          "1": 16302
+        },
+        "label_proportions": {
+          "0": 0.5941444469340503,
+          "1": 0.40585555306594967
+        }
+      },
+      "1": {
+        "sample_count": 40166,
+        "label_counts": {
+          "0": 23865,
+          "1": 16301
+        },
+        "label_proportions": {
+          "0": 0.5941592391574964,
+          "1": 0.4058407608425036
+        }
+      },
+      "2": {
+        "sample_count": 40166,
+        "label_counts": {
+          "0": 23865,
+          "1": 16301
+        },
+        "label_proportions": {
+          "0": 0.5941592391574964,
+          "1": 0.4058407608425036
+        }
+      },
+      "3": {
+        "sample_count": 40165,
+        "label_counts": {
+          "0": 23864,
+          "1": 16301
+        },
+        "label_proportions": {
+          "0": 0.5941491348188721,
+          "1": 0.40585086518112784
+        }
+      }
+    }
+  }
+}

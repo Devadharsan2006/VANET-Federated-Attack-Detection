@@ -1,0 +1,63 @@
+{
+  "experiment_started_at": "2026-12-24T14:06:25.911166+05:30",
+  "experiment_completed_at": "2026-12-24T14:07:20.546415+05:30",
+  "flower_simulation_completed": true,
+  "global_model_parameters_changed": true,
+  "dataset_summary": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "record_count": 200002,
+    "feature_columns": [
+      "speed_magnitude",
+      "heading_magnitude",
+      "acceleration_magnitude",
+      "posx",
+      "posy",
+      "hedx",
+      "hedy",
+      "spdy",
+      "spdx",
+      "aclx",
+      "acly"
+    ],
+    "target_column": "binary_label",
+    "label_mapping": {
+      "Normal": 0,
+      "Attack": 1,
+      "Fault": 1
+    },
+    "class_counts": {
+      "0": 118977,
+      "1": 81025
+    },
+    "class_proportions": {
+      "0": 0.5948790512094879,
+      "1": 0.4051209487905121
+    },
+    "duplicate_full_rows": 6819,
+    "duplicate_rows_retained": true
+  },
+  "duplicate_data_audit": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "source_duplicate_rows": 6819,
+    "train_test": {
+      "distinct_record_contents_in_both_splits": 1135,
+      "training_rows_in_shared_content_groups": 3872,
+      "test_rows_matching_training_content": 1722,
+      "test_percent_matching_training_content": 4.304892377690558,
+      "one_to_one_duplicate_overlap_pairs": 1679,
+      "one_to_one_overlap_percent_of_test": 4.197395065123372
+    },
+    "client_partitions": {
+      "iid": {
+        "duplicate_content_groups_across_clients": 1688,
+        "row_assignments_in_cross_client_duplicate_groups": 6241,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 3.900600621246117
+      },
+      "noniid": {
+        "duplicate_content_groups_across_clients": 934,
+        "row_assignments_in_cross_client_duplicate_groups": 4459,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 2.7868575821401116
+      }
+    }
+  }
+}

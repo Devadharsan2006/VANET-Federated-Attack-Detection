@@ -1,0 +1,14 @@
+{
+  "random_seed": 42,
+  "test_size": 0.2,
+  "train_samples": 160001,
+  "test_samples": 40001,
+  "train_index_coverage": 160001,
+  "test_index_coverage": 40001,
+  "train_test_overlap": 0,
+  "global_label_counts": {
+    "0": 95181,
+    "1": 64820
+  },
+  "scaler_fitted_on": "global_training_data_only"
+}

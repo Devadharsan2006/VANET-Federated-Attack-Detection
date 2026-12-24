@@ -1,0 +1,64 @@
+{
+  "experiment_started_at": "2026-12-24T15:22:10.239615+05:30",
+  "experiment_completed_at": "2026-12-24T15:23:26.194305+05:30",
+  "flower_simulation_completed": true,
+  "global_model_parameters_changed": true,
+  "dataset_summary": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "record_count": 200002,
+    "feature_columns": [
+      "speed_magnitude",
+      "heading_magnitude",
+      "acceleration_magnitude",
+      "posx",
+      "posy",
+      "hedx",
+      "hedy",
+      "spdy",
+      "spdx",
+      "aclx",
+      "acly"
+    ],
+    "target_column": "binary_label",
+    "label_mapping": {
+      "Normal": 0,
+      "Attack": 1,
+      "Fault": 1
+    },
+    "class_counts": {
+      "0": 118977,
+      "1": 81025
+    },
+    "class_proportions": {
+      "0": 0.5948790512094879,
+      "1": 0.4051209487905121
+    },
+    "duplicate_full_rows": 6819,
+    "duplicate_rows_retained": true,
+    "split_type": "group_aware"
+  },
+  "duplicate_data_audit": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "source_duplicate_rows": 6819,
+    "train_test": {
+      "distinct_record_contents_in_both_splits": 0,
+      "training_rows_in_shared_content_groups": 0,
+      "test_rows_matching_training_content": 0,
+      "test_percent_matching_training_content": 0.0,
+      "one_to_one_duplicate_overlap_pairs": 0,
+      "one_to_one_overlap_percent_of_test": 0.0
+    },
+    "client_partitions": {
+      "iid": {
+        "duplicate_content_groups_across_clients": 1873,
+        "row_assignments_in_cross_client_duplicate_groups": 7161,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 4.457127919135587
+      },
+      "noniid": {
+        "duplicate_content_groups_across_clients": 1433,
+        "row_assignments_in_cross_client_duplicate_groups": 6195,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 3.8558731265249215
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "measurement": "estimated_raw_numpy_parameter_payload",
+  "wireless_communication_measured": false,
+  "parameter_count": 2881,
+  "model_payload_bytes_per_client": 11524,
+  "per_round": [
+    {
+      "round": 1,
+      "model_parameter_count": 2881,
+      "model_payload_bytes_per_client": 11524,
+      "estimated_upload_volume_bytes": 46096,
+      "estimated_download_volume_bytes": 46096,
+      "estimated_total_communication_volume_bytes": 92192
+    },
+    {
+      "round": 2,
+      "model_parameter_count": 2881,
+      "model_payload_bytes_per_client": 11524,
+      "estimated_upload_volume_bytes": 46096,
+      "estimated_download_volume_bytes": 46096,
+      "estimated_total_communication_volume_bytes": 92192
+    },
+    {
+      "round": 3,
+      "model_parameter_count": 2881,
+      "model_payload_bytes_per_client": 11524,
+      "estimated_upload_volume_bytes": 46096,
+      "estimated_download_volume_bytes": 46096,
+      "estimated_total_communication_volume_bytes": 92192
+    },
+    {
+      "round": 4,
+      "model_parameter_count": 2881,
+      "model_payload_bytes_per_client": 11524,
+      "estimated_upload_volume_bytes": 46096,
+      "estimated_download_volume_bytes": 46096,
+      "estimated_total_communication_volume_bytes": 92192
+    },
+    {
+      "round": 5,
+      "model_parameter_count": 2881,
+      "model_payload_bytes_per_client": 11524,
+      "estimated_upload_volume_bytes": 46096,
+      "estimated_download_volume_bytes": 46096,
+      "estimated_total_communication_volume_bytes": 92192
+    }
+  ],
+  "totals": {
+    "estimated_upload_volume_bytes": 230480,
+    "estimated_download_volume_bytes": 230480,
+    "estimated_total_communication_volume_bytes": 460960
+  },
+  "protocol_overhead_included": false
+}

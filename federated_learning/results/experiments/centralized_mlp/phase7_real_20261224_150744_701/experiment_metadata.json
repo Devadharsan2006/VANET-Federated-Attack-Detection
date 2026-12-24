@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-24T15:16:51.160194+05:30",
+  "completed_at": "2026-12-24T15:17:43.068112+05:30",
+  "experiment_duration_seconds": 44.8692876000423,
+  "model_parameters_changed": true,
+  "global_duplicate_audit": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "source_duplicate_rows": 6819,
+    "train_test": {
+      "distinct_record_contents_in_both_splits": 1135,
+      "training_rows_in_shared_content_groups": 3872,
+      "test_rows_matching_training_content": 1722,
+      "test_percent_matching_training_content": 4.304892377690558,
+      "one_to_one_duplicate_overlap_pairs": 1679,
+      "one_to_one_overlap_percent_of_test": 4.197395065123372
+    },
+    "client_partitions": {
+      "iid": {
+        "duplicate_content_groups_across_clients": 1688,
+        "row_assignments_in_cross_client_duplicate_groups": 6241,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 3.900600621246117
+      },
+      "noniid": {
+        "duplicate_content_groups_across_clients": 934,
+        "row_assignments_in_cross_client_duplicate_groups": 4459,
+        "percent_of_client_assignments_in_cross_client_duplicate_groups": 2.7868575821401116
+      }
+    }
+  },
+  "evaluation_split": "original_phase3_split"
+}

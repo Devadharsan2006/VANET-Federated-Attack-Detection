@@ -1,0 +1,71 @@
+{
+  "experiment": "centralized_mlp",
+  "artifact_dir": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\federated_learning\\results\\group_aware\\phase7_real_20261224_150744_701\\artifacts",
+  "dataset_summary": {
+    "source_csv": "C:\\Users\\Admin\\Desktop\\fyp_vanet\\VANET-Federated-Attack-Detection\\data\\processed\\selected_features.csv",
+    "record_count": 200002,
+    "feature_columns": [
+      "speed_magnitude",
+      "heading_magnitude",
+      "acceleration_magnitude",
+      "posx",
+      "posy",
+      "hedx",
+      "hedy",
+      "spdy",
+      "spdx",
+      "aclx",
+      "acly"
+    ],
+    "target_column": "binary_label",
+    "label_mapping": {
+      "Normal": 0,
+      "Attack": 1,
+      "Fault": 1
+    },
+    "class_counts": {
+      "0": 118977,
+      "1": 81025
+    },
+    "class_proportions": {
+      "0": 0.5948790512094879,
+      "1": 0.4051209487905121
+    },
+    "duplicate_full_rows": 6819,
+    "duplicate_rows_retained": true,
+    "split_type": "group_aware"
+  },
+  "training_samples": 160664,
+  "test_samples": 39338,
+  "uses_complete_global_training_set": true,
+  "epochs": 5,
+  "equivalent_federated_rounds": 5,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "loss": "BCEWithLogitsLoss",
+  "random_seed": 42,
+  "model": {
+    "input_dim": 11,
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "dropout": 0.1,
+    "output_dim": 1
+  },
+  "feature_columns": [
+    "speed_magnitude",
+    "heading_magnitude",
+    "acceleration_magnitude",
+    "posx",
+    "posy",
+    "hedx",
+    "hedy",
+    "spdy",
+    "spdx",
+    "aclx",
+    "acly"
+  ]
+}

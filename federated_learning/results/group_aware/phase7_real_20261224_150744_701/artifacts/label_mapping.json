@@ -1,0 +1,11 @@
+{
+  "label_mapping": {
+    "Normal": 0,
+    "Attack": 1,
+    "Fault": 1
+  },
+  "binary_label_names": {
+    "0": "Normal",
+    "1": "Attack"
+  }
+}

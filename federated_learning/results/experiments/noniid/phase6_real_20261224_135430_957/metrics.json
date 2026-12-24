@@ -1,0 +1,393 @@
+{
+  "positive_class": "Attack",
+  "final_global_test_metrics": {
+    "loss": 0.49107757210731506,
+    "accuracy": 0.7703307417314567,
+    "precision": 0.9689922480620154,
+    "recall": 0.44739278000617094,
+    "f1_score": 0.6121501245408874,
+    "fpr": 0.009749537737434862,
+    "fnr": 0.5526072199938291,
+    "tn": 23564,
+    "fp": 232,
+    "fn": 8955,
+    "tp": 7250,
+    "confusion_matrix": [
+      [
+        23564,
+        232
+      ],
+      [
+        8955,
+        7250
+      ]
+    ]
+  },
+  "per_round_metrics": [
+    {
+      "round": 1,
+      "global_evaluation_loss": 0.5267654061317444,
+      "participating_clients": 4,
+      "sample_counts": {
+        "2": 353,
+        "0": 75625,
+        "3": 24203,
+        "1": 59820
+      },
+      "local_loss": 0.3940689847804635,
+      "local_accuracy": 0.7915013031168555,
+      "aggregation_duration_seconds": 0.000697100069373846,
+      "fit_duration_seconds": 22.455139000085182,
+      "round_duration_seconds": 22.925094700069167,
+      "clients": [
+        {
+          "client_id": "2",
+          "num_examples": 353,
+          "loss": 0.5569840669631958,
+          "accuracy": 0.9376770538243626,
+          "training_duration_seconds": 0.332558499998413,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "0",
+          "num_examples": 75625,
+          "loss": 0.5039758086204529,
+          "accuracy": 0.685500826446281,
+          "training_duration_seconds": 5.651616599992849,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "3",
+          "num_examples": 24203,
+          "loss": 0.004896399565041065,
+          "accuracy": 0.9994215593108292,
+          "training_duration_seconds": 2.4639298000838608,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "1",
+          "num_examples": 59820,
+          "loss": 0.41162049770355225,
+          "accuracy": 0.8405215646940822,
+          "training_duration_seconds": 4.8574506000149995,
+          "model_update_bytes": 11524
+        }
+      ],
+      "global_metrics": {
+        "loss": 0.5267654061317444,
+        "accuracy": 0.7465313367165821,
+        "precision": 0.9303348467650397,
+        "recall": 0.4046282011724776,
+        "f1_score": 0.5639702403990883,
+        "fpr": 0.020633719952933265,
+        "fnr": 0.5953717988275223,
+        "tn": 23305,
+        "fp": 491,
+        "fn": 9648,
+        "tp": 6557,
+        "confusion_matrix": [
+          [
+            23305,
+            491
+          ],
+          [
+            9648,
+            6557
+          ]
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "global_evaluation_loss": 0.5049335956573486,
+      "participating_clients": 4,
+      "sample_counts": {
+        "3": 24203,
+        "2": 353,
+        "1": 59820,
+        "0": 75625
+      },
+      "local_loss": 0.3880549693689704,
+      "local_accuracy": 0.7952575296404397,
+      "aggregation_duration_seconds": 0.00041229999624192715,
+      "fit_duration_seconds": 5.569399099913426,
+      "round_duration_seconds": 5.979998499969952,
+      "clients": [
+        {
+          "client_id": "3",
+          "num_examples": 24203,
+          "loss": 0.003953122533857822,
+          "accuracy": 0.9995455108870801,
+          "training_duration_seconds": 2.1642723999684677,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "2",
+          "num_examples": 353,
+          "loss": 0.4259369373321533,
+          "accuracy": 0.7393767705382436,
+          "training_duration_seconds": 0.03986010001972318,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "1",
+          "num_examples": 59820,
+          "loss": 0.40168794989585876,
+          "accuracy": 0.846756937479104,
+          "training_duration_seconds": 4.368454799987376,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "0",
+          "num_examples": 75625,
+          "loss": 0.5000221729278564,
+          "accuracy": 0.689401652892562,
+          "training_duration_seconds": 5.161402300000191,
+          "model_update_bytes": 11524
+        }
+      ],
+      "global_metrics": {
+        "loss": 0.5049335956573486,
+        "accuracy": 0.7549561260968476,
+        "precision": 0.9502179721558149,
+        "recall": 0.41697007096575134,
+        "f1_score": 0.5796019900497512,
+        "fpr": 0.014876449823499747,
+        "fnr": 0.5830299290342487,
+        "tn": 23442,
+        "fp": 354,
+        "fn": 9448,
+        "tp": 6757,
+        "confusion_matrix": [
+          [
+            23442,
+            354
+          ],
+          [
+            9448,
+            6757
+          ]
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "global_evaluation_loss": 0.49804505705833435,
+      "participating_clients": 4,
+      "sample_counts": {
+        "1": 59820,
+        "2": 353,
+        "0": 75625,
+        "3": 24203
+      },
+      "local_loss": 0.3843059717027643,
+      "local_accuracy": 0.7964637721014244,
+      "aggregation_duration_seconds": 0.00034190004225820303,
+      "fit_duration_seconds": 6.3091461000731215,
+      "round_duration_seconds": 6.7254381000529975,
+      "clients": [
+        {
+          "client_id": "1",
+          "num_examples": 59820,
+          "loss": 0.3974660634994507,
+          "accuracy": 0.8483116014710799,
+          "training_duration_seconds": 4.9749290000181645,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "2",
+          "num_examples": 353,
+          "loss": 0.4909186363220215,
+          "accuracy": 0.6147308781869688,
+          "training_duration_seconds": 0.04807379993144423,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "0",
+          "num_examples": 75625,
+          "loss": 0.49518635869026184,
+          "accuracy": 0.6913057851239669,
+          "training_duration_seconds": 5.922749300021678,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "3",
+          "num_examples": 24203,
+          "loss": 0.0037663597613573074,
+          "accuracy": 0.9995455108870801,
+          "training_duration_seconds": 2.601621499983594,
+          "model_update_bytes": 11524
+        }
+      ],
+      "global_metrics": {
+        "loss": 0.49804505705833435,
+        "accuracy": 0.76105597360066,
+        "precision": 0.950399783168451,
+        "recall": 0.4327676643011416,
+        "f1_score": 0.5947252374491181,
+        "fpr": 0.015380736258194654,
+        "fnr": 0.5672323356988583,
+        "tn": 23430,
+        "fp": 366,
+        "fn": 9192,
+        "tp": 7013,
+        "confusion_matrix": [
+          [
+            23430,
+            366
+          ],
+          [
+            9192,
+            7013
+          ]
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "global_evaluation_loss": 0.4943973422050476,
+      "participating_clients": 4,
+      "sample_counts": {
+        "0": 75625,
+        "2": 353,
+        "3": 24203,
+        "1": 59820
+      },
+      "local_loss": 0.3814340814290316,
+      "local_accuracy": 0.7979950125311717,
+      "aggregation_duration_seconds": 0.0003013000823557377,
+      "fit_duration_seconds": 5.410129200085066,
+      "round_duration_seconds": 5.734622300020419,
+      "clients": [
+        {
+          "client_id": "0",
+          "num_examples": 75625,
+          "loss": 0.4919195771217346,
+          "accuracy": 0.6927603305785124,
+          "training_duration_seconds": 5.076947299996391,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "2",
+          "num_examples": 353,
+          "loss": 0.49619317054748535,
+          "accuracy": 0.6345609065155807,
+          "training_duration_seconds": 0.035084999981336296,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "3",
+          "num_examples": 24203,
+          "loss": 0.003663433715701103,
+          "accuracy": 0.9995455108870801,
+          "training_duration_seconds": 1.9459555000066757,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "1",
+          "num_examples": 59820,
+          "loss": 0.3939250111579895,
+          "accuracy": 0.8504513540621865,
+          "training_duration_seconds": 4.192247199942358,
+          "model_update_bytes": 11524
+        }
+      ],
+      "global_metrics": {
+        "loss": 0.4943973422050476,
+        "accuracy": 0.7657808554786131,
+        "precision": 0.9554904051172708,
+        "recall": 0.4424560320888615,
+        "f1_score": 0.6048336074908263,
+        "fpr": 0.01403597243234157,
+        "fnr": 0.5575439679111386,
+        "tn": 23462,
+        "fp": 334,
+        "fn": 9035,
+        "tp": 7170,
+        "confusion_matrix": [
+          [
+            23462,
+            334
+          ],
+          [
+            9035,
+            7170
+          ]
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "global_evaluation_loss": 0.49107757210731506,
+      "participating_clients": 4,
+      "sample_counts": {
+        "2": 353,
+        "1": 59820,
+        "0": 75625,
+        "3": 24203
+      },
+      "local_loss": 0.37922750990112,
+      "local_accuracy": 0.7997575015156155,
+      "aggregation_duration_seconds": 0.0002730999840423465,
+      "fit_duration_seconds": 6.721207199967466,
+      "round_duration_seconds": 7.16723129991442,
+      "clients": [
+        {
+          "client_id": "2",
+          "num_examples": 353,
+          "loss": 0.4988446533679962,
+          "accuracy": 0.6175637393767706,
+          "training_duration_seconds": 0.030579700018279254,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "1",
+          "num_examples": 59820,
+          "loss": 0.39111408591270447,
+          "accuracy": 0.8525743898361752,
+          "training_duration_seconds": 5.625636899960227,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "0",
+          "num_examples": 75625,
+          "loss": 0.4894968867301941,
+          "accuracy": 0.6948892561983471,
+          "training_duration_seconds": 6.395601599942893,
+          "model_update_bytes": 11524
+        },
+        {
+          "client_id": "3",
+          "num_examples": 24203,
+          "loss": 0.003555012634024024,
+          "accuracy": 0.9995455108870801,
+          "training_duration_seconds": 1.993921700050123,
+          "model_update_bytes": 11524
+        }
+      ],
+      "global_metrics": {
+        "loss": 0.49107757210731506,
+        "accuracy": 0.7703307417314567,
+        "precision": 0.9689922480620154,
+        "recall": 0.44739278000617094,
+        "f1_score": 0.6121501245408874,
+        "fpr": 0.009749537737434862,
+        "fnr": 0.5526072199938291,
+        "tn": 23564,
+        "fp": 232,
+        "fn": 8955,
+        "tp": 7250,
+        "confusion_matrix": [
+          [
+            23564,
+            232
+          ],
+          [
+            8955,
+            7250
+          ]
+        ]
+      }
+    }
+  ]
+}

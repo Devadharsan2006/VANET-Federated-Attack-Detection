@@ -1,0 +1,22 @@
+{
+  "split_strategy": "StratifiedGroupKFold",
+  "n_splits": 5,
+  "random_seed": 42,
+  "unique_content_groups": 193183,
+  "train_content_groups": 154877,
+  "test_content_groups": 38306,
+  "group_overlap": 0,
+  "train_samples": 160664,
+  "test_samples": 39338,
+  "actual_test_fraction": 0.19668803311966881,
+  "train_label_counts": {
+    "0": 95459,
+    "1": 65205
+  },
+  "test_label_counts": {
+    "0": 23518,
+    "1": 15820
+  },
+  "scaler_fitted_on": "group_aware_training_data_only",
+  "duplicate_rows_removed": 0
+}

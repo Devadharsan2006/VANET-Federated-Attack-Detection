@@ -1,0 +1,25 @@
+{
+  "feature_columns": [
+    "speed_magnitude",
+    "heading_magnitude",
+    "acceleration_magnitude",
+    "posx",
+    "posy",
+    "hedx",
+    "hedy",
+    "spdy",
+    "spdx",
+    "aclx",
+    "acly"
+  ],
+  "label_column": "binary_label",
+  "label_mapping": {
+    "Normal": 0,
+    "Attack": 1,
+    "Fault": 1
+  },
+  "binary_label_names": {
+    "0": "Normal",
+    "1": "Attack"
+  }
+}
