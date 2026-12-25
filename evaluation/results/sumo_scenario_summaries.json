@@ -1,0 +1,53 @@
+{
+  "low": {
+    "scenario": "low",
+    "total_vehicles": 20,
+    "mobility_records": 1270,
+    "v2v_messages": 1880,
+    "sim_start_s": 1.0,
+    "sim_end_s": 120.0,
+    "avg_active_duration_s": 63.5,
+    "avg_speed_mps": 10.782119299973319,
+    "avg_neighbors_per_vehicle": 2.18506077207243,
+    "max_neighbors_observed": 6,
+    "avg_connectivity_ratio": 0.6892074684140954,
+    "avg_participation_ratio": 0.5291666666666667,
+    "avg_link_distance_m": 47.23997026803506,
+    "avg_stability_score": 0.6375725821122844,
+    "dropout_risk_ratio": 0.3107925315859046
+  },
+  "medium": {
+    "scenario": "medium",
+    "total_vehicles": 40,
+    "mobility_records": 2586,
+    "v2v_messages": 14516,
+    "sim_start_s": 1.0,
+    "sim_end_s": 120.0,
+    "avg_active_duration_s": 64.65,
+    "avg_speed_mps": 8.966389834420426,
+    "avg_neighbors_per_vehicle": 6.341432301403826,
+    "max_neighbors_observed": 17,
+    "avg_connectivity_ratio": 0.8688091956446218,
+    "avg_participation_ratio": 0.5387500000000001,
+    "avg_link_distance_m": 49.42796470282338,
+    "avg_stability_score": 0.6737470993934712,
+    "dropout_risk_ratio": 0.13119080435537822
+  },
+  "high": {
+    "scenario": "high",
+    "total_vehicles": 80,
+    "mobility_records": 5306,
+    "v2v_messages": 87710,
+    "sim_start_s": 1.0,
+    "sim_end_s": 120.0,
+    "avg_active_duration_s": 66.325,
+    "avg_speed_mps": 7.121175926027212,
+    "avg_neighbors_per_vehicle": 16.055623423627747,
+    "max_neighbors_observed": 47,
+    "avg_connectivity_ratio": 0.9950075073583704,
+    "avg_participation_ratio": 0.5527083333333334,
+    "avg_link_distance_m": 50.820199642856856,
+    "avg_stability_score": 0.7395266735572129,
+    "dropout_risk_ratio": 0.004992492641629598
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "model": "Centralized Temporal MLP",
+    "category": "Centralized ML",
+    "metrics": {
+      "accuracy": 0.9564096860546278,
+      "precision": 0.9948159231239332,
+      "recall": 0.8967213737557936,
+      "f1_score": 0.94322507168047,
+      "fpr": 0.0031648419508806236,
+      "fnr": 0.10327862624420636,
+      "tn": 77483,
+      "fp": 246,
+      "fn": 5437,
+      "tp": 47207,
+      "confusion_matrix": [
+        [
+          77483,
+          246
+        ],
+        [
+          5437,
+          47207
+        ]
+      ],
+      "loss": 0.15760357677936554
+    },
+    "comm_bytes_raw": 0,
+    "train_time_s": 15.547951000742614,
+    "batch_inference_ms": 174.88570045679808,
+    "single_msg_latency_ms": 0.0013414257588365542,
+    "notes": "18 map-independent temporal features, sender-grouped split (0 overlap)."
+  },
+  {
+    "model": "Centralized Temporal XGBoost",
+    "category": "Centralized ML",
+    "metrics": {
+      "accuracy": 0.9576906261265753,
+      "precision": 0.9950420168067227,
+      "recall": 0.8997036699338956,
+      "f1_score": 0.9449742627987711,
+      "fpr": 0.003036189839056208,
+      "fnr": 0.1002963300661044,
+      "tn": 77493,
+      "fp": 236,
+      "fn": 5280,
+      "tp": 47364,
+      "confusion_matrix": [
+        [
+          77493,
+          236
+        ],
+        [
+          5280,
+          47364
+        ]
+      ],
+      "loss": null
+    },
+    "comm_bytes_raw": 0,
+    "train_time_s": 5.527864400297403,
+    "batch_inference_ms": 97.17470034956932,
+    "single_msg_latency_ms": 0.0007453590877679376,
+    "notes": "18 map-independent temporal features, sender-grouped split (0 overlap)."
+  }
+]
